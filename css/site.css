@@ -384,3 +384,7 @@ p { text-wrap: balance; }
   .slide { position: relative; display: block; left: auto; margin: 0 auto 1rem; height: auto; aspect-ratio: 16 / 9; }
   .timeline, .info, .grade-range, .arrow { display: none; }
 }
+.contact .cards .card:first-child .card-value {
+  font-size: clamp(0.75rem, 3.8vw, 1rem);
+  white-space: nowrap;
+}
